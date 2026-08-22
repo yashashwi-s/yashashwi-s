@@ -1,12 +1,17 @@
 #!/usr/bin/env python3
 """Generate the animated SVG assets for the profile README.
 
-Everything is deterministic (seeded RNG) and self-contained: no external
-images, fonts, or services. Animations are SMIL, which survives GitHub's
-camo proxy because they are plain attributes on repo-hosted SVG files.
+Everything is deterministic (seeded RNG where used) and self-contained: no
+external images, fonts, or services. Animations are SMIL, which survives
+GitHub's camo proxy because they are plain attributes on repo-hosted SVGs.
+
+Every number rendered here is real:
+  16    stars on Arras          (github.com/yashashwi-s/Arras)
+  1720  Codeforces expert peak  (codeforces.com/profile/hackerman15)
+  189   documents in Lathe      (lathe canonical corpus)
+  2     apps on the brew tap    (arras.rb, fadeo.rb in homebrew-tap/Casks)
 """
 
-import random
 from pathlib import Path
 
 ASSETS = Path(__file__).resolve().parent.parent / "assets"
@@ -33,11 +38,9 @@ def esc(s: str) -> str:
 
 
 # ---------------------------------------------------------------------------
-# header.svg : name, cycling role line, twinkling contribution grid
+# header.svg : name, cycling role line, live status, column of true numbers
 # ---------------------------------------------------------------------------
 def build_header() -> str:
-    rng = random.Random(42)
-
     roles = [
         "reinforcement learning",
         "systems code",
@@ -50,40 +53,34 @@ def build_header() -> str:
     for i, role in enumerate(roles):
         role_texts.append(
             f'<text class="role" x="70" y="176" opacity="0"><tspan fill="{GREEN_BRIGHT}">&gt; </tspan>'
-            f'{esc(role)}<animate attributeName="opacity" dur="{cycle}s" begin="{i * slot:g}s" '
+            f'{esc(role)}<animate attributeName="opacity" dur="{cycle:g}s" begin="{i * slot:g}s" '
             f'values="0;1;1;0;0" keyTimes="0;0.05;0.22;0.27;1" repeatCount="indefinite"/></text>'
         )
 
-    # contribution-style grid: 7 rows x 26 cols, some cells lit, a few twinkle
-    greens = ["#0e4429", "#006d32", "#26a641", "#39d353"]
-    weights = [34, 30, 22, 14]
-    cells = []
-    twinkles = []
-    cols, rows = 26, 7
-    gx, gy, cell, gap = 556, 92, 9, 3
-    for r in range(rows):
-        for c in range(cols):
-            x = gx + c * (cell + gap)
-            y = gy + r * (cell + gap)
-            roll = rng.random()
-            if roll < 0.40:
-                fill = BG_CELL = "#161b22"
-            else:
-                fill = rng.choices(greens, weights)[0]
-            cell_svg = f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2" fill="{fill}"/>'
-            if roll >= 0.40 and rng.random() < 0.16:
-                dur = rng.uniform(3.5, 8.0)
-                begin = rng.uniform(0, dur)
-                cell_svg = (
-                    f'<rect x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2" fill="{fill}">'
-                    f'<animate attributeName="fill" values="{fill};#39d353;{fill}" '
-                    f'dur="{dur:.2f}s" begin="{begin:.2f}s" repeatCount="indefinite"/></rect>'
-                )
-                twinkles.append(cell_svg)
-            else:
-                cells.append(cell_svg)
-
-    grid_svg = "".join(cells) + "".join(twinkles)
+    # right column: four verified numbers
+    stats = [
+        ("16", "stars on arras"),
+        ("1720", "codeforces expert, peak"),
+        ("189", "docs in the lathe corpus"),
+        ("2", "apps on homebrew"),
+    ]
+    stat_svg = []
+    top = 96
+    pitch = 46
+    for i, (value, label) in enumerate(stats):
+        vy = top + i * pitch
+        ly = vy + 17
+        if i > 0:
+            hy = vy - 14
+            stat_svg.append(f'<line x1="668" y1="{hy}" x2="852" y2="{hy}" stroke="{BORDER}"/>')
+        stat_svg.append(
+            f'<text x="852" y="{vy}" text-anchor="end" font-size="21" font-weight="600" '
+            f'fill="#e6edf3">{esc(value)}</text>'
+        )
+        stat_svg.append(
+            f'<text x="852" y="{ly}" text-anchor="end" font-size="10.5" letter-spacing="0.6" '
+            f'fill="{FAINT}" class="mono">{esc(label.upper())}</text>'
+        )
 
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Yashashwi Singhania">
   <defs>
@@ -120,9 +117,8 @@ def build_header() -> str:
   </circle>
   <text x="68" y="251" font-size="13.5" fill="{MUTED}">shipping something, most likely</text>
 
-  <!-- contribution grid -->
-  {grid_svg}
-  <text x="866" y="82" text-anchor="end" font-size="11" fill="{FAINT}" class="mono">commits, more or less</text>
+  <!-- the numbers, all real -->
+  {''.join(stat_svg)}
 </svg>
 '''
 

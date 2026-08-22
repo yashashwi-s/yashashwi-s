@@ -20,7 +20,7 @@
 | **[Arras](https://github.com/yashashwi-s/Arras)** | photos live on your desktop as borderless widgets, each at its true aspect ratio. no cropping, no black bars. previously Photo WidgetOSX, then Tableau | Swift, SwiftUI, AppKit, Core Animation |
 | **[Fadeo](https://github.com/yashashwi-s/Fadeo)** | watches the frontmost app, the desktop you are on, whether you are in a meeting, then plays, fades or switches audio to match. every rule is yours, down to the second | Swift, SwiftUI, macOS audio |
 | **[CodeForge](https://code-forge-one.vercel.app/)** | competitive programming platform on Codeforces data: custom contests, performance analytics, personalized recommendations, ICPC-style leaderboards | React, Node.js, MongoDB |
-| **[OMR-Checker](https://omr-checker-orcin.vercel.app)** | hosted deployment of OMRChecker: OMR sheets graded through a web UI and API, tuned for headless rendering | Python, OpenCV, NumPy |
+| [OMR-Checker](https://omr-checker-orcin.vercel.app) | hosted deployment of the open source OMRChecker engine, wrapped in a web UI and API, tuned for headless rendering | Python, OpenCV, NumPy |
 
 > **[PureMac](https://puremac.yashashwi.me)** is the studio name for the Mac apps. Both are open source and free to run:
 >
@@ -58,8 +58,8 @@
 | [auto-wifi](https://github.com/yashashwi-s/auto-wifi) | never see a Sophos captive portal login page again. macOS LaunchAgent, zero dependencies |
 | [pyFOOMB GUI](https://github.com/yashashwi-s/pyFOOMB) | frontend for the pyFOOMB bioprocess toolkit, built as my UG project |
 | [TDigest](https://github.com/Grimreaper00025/TDigest) | multithreaded t-digest quantile sketches in C++, built by me, contributed under the Grimreaper00025 account |
-| [chess-mcts](https://github.com/yashashwi-s/chess-mtcs) | small chess engine playing with Monte Carlo tree search |
-| [EduBridge](https://github.com/conjectureguy/EduBridge) | team project connecting students and educators |
+| [chess-mcts](https://github.com/yashashwi-s/chess-mtcs) | a chess engine with Monte Carlo tree search, work in progress |
+| [EduBridge](https://github.com/conjectureguy/EduBridge) | team project, repo lives under a teammate's account |
 
 ## toolchain
 
