@@ -6,9 +6,8 @@
 
 | | |
 |---|---|
-| building | [Fadeo](https://github.com/yashashwi-s/Fadeo), audio that reacts to what you are doing on macOS |
+| building | [Arras](https://github.com/yashashwi-s/Arras), photos on your macOS desktop as borderless widgets at true aspect ratio |
 | measuring | [Lathe](https://github.com/yashashwi-s/lathe), a source-only LaTeX to Typst benchmark, 189 documents deep |
-| training | free-for-all Pacman agents with DQN in [FFA-Pacman](https://github.com/yashashwi-s/FFA-Pacman) |
 | studying | Biochemical Engineering, dual degree, IIT (BHU) Varanasi, class of 2028 |
 | based in | Varanasi, India |
 
@@ -32,8 +31,6 @@
 ## benchmarks and research
 
 **[Lathe](https://github.com/yashashwi-s/lathe)** asks two separate questions of every conversion job: did it produce a valid Typst document, and when it did, what did the rendered PDF preserve? Fidelity is a vector of content, layout, reading order, pagination and typography, with explicit abstentions instead of one collapsed score.
-
-**[FFA-Pacman](https://github.com/yashashwi-s/FFA-Pacman)** is a free-for-all multi-agent environment written from scratch on PettingZoo. DQN agents trained with Stable Baselines3 compete for energy and eliminate each other to survive.
 
 **[Multi-Agent-RL](https://github.com/yashashwi-s/Multi-Agent-RL)** studies two-agent reinforcement games without shared states: value and policy iteration algorithms with convergence proofs to Nash equilibrium. **[RLbook](https://github.com/yashashwi-s/RLbook)** is Sutton and Barto worked through example by example in Python.
 
@@ -60,7 +57,7 @@
 |---|---|
 | [auto-wifi](https://github.com/yashashwi-s/auto-wifi) | never see a Sophos captive portal login page again. macOS LaunchAgent, zero dependencies |
 | [pyFOOMB GUI](https://github.com/yashashwi-s/pyFOOMB) | frontend for the pyFOOMB bioprocess toolkit, built as my UG project |
-| [TDigest](https://github.com/Grimreaper00025/TDigest) | multithreaded t-digest quantile sketches in C++, team build |
+| [TDigest](https://github.com/Grimreaper00025/TDigest) | multithreaded t-digest quantile sketches in C++, built by me, contributed under the Grimreaper00025 account |
 | [chess-mcts](https://github.com/yashashwi-s/chess-mtcs) | small chess engine playing with Monte Carlo tree search |
 | [EduBridge](https://github.com/conjectureguy/EduBridge) | team project connecting students and educators |
 
@@ -69,7 +66,7 @@
 **languages** Python, C++, JavaScript, TypeScript, Swift, LaTeX
 **native mac** SwiftUI, AppKit, Core Animation
 **web** React, Next.js, Node.js, Flask, MongoDB, Tailwind CSS
-**ml** Stable Baselines3, PettingZoo, Weaviate, embeddings, RAG
+**ml** Weaviate, embeddings, RAG
 **ops** Docker, GitHub Actions, Vercel, Linux, macOS
 
 ## elsewhere
@@ -77,5 +74,3 @@
 [yashashwi.me](https://yashashwi.me) · [CV](https://cv.yashashwi.me) · [PureMac](https://puremac.yashashwi.me) · [LinkedIn](https://linkedin.com/in/yashashwi-singhania-b500bb2a9) · [Codeforces](https://codeforces.com/profile/hackerman15) · [email](mailto:yashashwi.singhania.bce23@itbhu.ac.in)
 
 <img src="assets/wave.svg" width="100%" alt="">
-
-<sub>built by hand. the moving parts are plain SVG files living in assets/, because GitHub strips scripts. regenerate them with python3 scripts/generate_assets.py.</sub>
