@@ -17,7 +17,7 @@
 
 | project | what it is | stack |
 |---|---|---|
-| **[Arras](https://github.com/yashashwi-s/Arras)** | photos live on your desktop as borderless widgets, each at its true aspect ratio. no cropping, no black bars. previously Photo WidgetOSX, then Tableau | Swift, SwiftUI, AppKit, Core Animation |
+| **[Arras](https://arras.yashashwi.me/)** ([source](https://github.com/yashashwi-s/Arras)) | photos live on your desktop as borderless widgets, each at its true aspect ratio. no cropping, no black bars. previously Photo Widget OSX, then Tableau | Swift, SwiftUI, AppKit, Core Animation |
 | **[Fadeo](https://github.com/yashashwi-s/Fadeo)** | watches the frontmost app, the desktop you are on, whether you are in a meeting, then plays, fades or switches audio to match. every rule is yours, down to the second | Swift, SwiftUI, macOS audio |
 | **[CodeForge](https://code-forge-one.vercel.app/)** | competitive programming platform on Codeforces data: custom contests, performance analytics, personalized recommendations, ICPC-style leaderboards | React, Node.js, MongoDB |
 | [OMR-Checker](https://omr-checker-orcin.vercel.app) | hosted deployment of the open source OMRChecker engine, wrapped in a web UI and API, tuned for headless rendering | Python, OpenCV, NumPy |
