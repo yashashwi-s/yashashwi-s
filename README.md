@@ -22,7 +22,7 @@ I study biochemical engineering at **IIT (BHU), Varanasi**. I also write Mac app
   <a href="https://tryarras.tech/"><img src="./assets/arras.png" alt="Arras for Mac" width="100%"></a>
   <h3><a href="https://github.com/yashashwi-s/Arras">Arras</a> &nbsp; <sub>★ 60</sub></h3>
   <p>Put photos, collages and slideshows on your desktop without cropping them to fit a widget.</p>
-  <p><a href="https://tryarras.tech/">Website</a> · <a href="https://github.com/yashashwi-s/Arras">Source</a> · <a href="https://github.com/yashashwi-s/Arras/releases/tag/v2.5.3">v2.5.3</a></p>
+  <p><a href="https://tryarras.tech/">Website</a> · <a href="https://github.com/yashashwi-s/Arras">Source</a> · <a href="https://github.com/yashashwi-s/Arras/releases/tag/v2.6.0">v2.6.0</a></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://sonokeep.com"><img src="./assets/sonokeep.png" alt="SonoKeep for Mac" width="100%"></a>
@@ -38,11 +38,11 @@ I study biochemical engineering at **IIT (BHU), Varanasi**. I also write Mac app
 <!-- activity:start -->
 | Repository | Main language | Pushed (UTC) |
 | :--- | :--- | ---: |
+| <a href="https://github.com/yashashwi-s/sonokeep">sonokeep</a> | Swift | 30 Dec 2026 |
+| <a href="https://github.com/yashashwi-s/Arras">Arras</a> | Swift | 29 Dec 2026 |
 | <a href="https://github.com/yashashwi-s/website">website</a> | JavaScript | 29 Dec 2026 |
-| <a href="https://github.com/yashashwi-s/sonokeep">sonokeep</a> | Swift | 27 Dec 2026 |
 | <a href="https://github.com/yashashwi-s/padratnakar">padratnakar</a> | JavaScript | 23 Dec 2026 |
 | <a href="https://github.com/yashashwi-s/brimdrop">brimdrop</a> | Kotlin | 16 Dec 2026 |
-| <a href="https://github.com/yashashwi-s/Arras">Arras</a> | Swift | 26 Nov 2026 |
 <!-- activity:end -->
 
 ## A few experiments
