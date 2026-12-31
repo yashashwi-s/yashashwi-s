@@ -38,11 +38,11 @@ I study biochemical engineering at **IIT (BHU), Varanasi**. I also write Mac app
 <!-- activity:start -->
 | Repository | Main language | Pushed (UTC) |
 | :--- | :--- | ---: |
-| <a href="https://github.com/yashashwi-s/sonokeep">sonokeep</a> | Swift | 30 Dec 2026 |
-| <a href="https://github.com/yashashwi-s/Arras">Arras</a> | Swift | 29 Dec 2026 |
-| <a href="https://github.com/yashashwi-s/website">website</a> | JavaScript | 29 Dec 2026 |
+| <a href="https://github.com/yashashwi-s/sonokeep">sonokeep</a> | Swift | 31 Dec 2026 |
+| <a href="https://github.com/yashashwi-s/website">website</a> | JavaScript | 31 Dec 2026 |
+| <a href="https://github.com/yashashwi-s/Arras">Arras</a> | Swift | 30 Dec 2026 |
+| <a href="https://github.com/yashashwi-s/homebrew-tap">homebrew-tap</a> | Ruby | 30 Dec 2026 |
 | <a href="https://github.com/yashashwi-s/padratnakar">padratnakar</a> | JavaScript | 23 Dec 2026 |
-| <a href="https://github.com/yashashwi-s/brimdrop">brimdrop</a> | Kotlin | 16 Dec 2026 |
 <!-- activity:end -->
 
 ## A few experiments
