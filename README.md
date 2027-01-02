@@ -38,8 +38,8 @@ I study biochemical engineering at **IIT (BHU), Varanasi**. I also write Mac app
 <!-- activity:start -->
 | Repository | Main language | Pushed (UTC) |
 | :--- | :--- | ---: |
-| <a href="https://github.com/yashashwi-s/sonokeep">sonokeep</a> | Swift | 01 Jan 2027 |
-| <a href="https://github.com/yashashwi-s/Arras">Arras</a> | Swift | 01 Jan 2027 |
+| <a href="https://github.com/yashashwi-s/sonokeep">sonokeep</a> | Swift | 02 Jan 2027 |
+| <a href="https://github.com/yashashwi-s/Arras">Arras</a> | Swift | 02 Jan 2027 |
 | <a href="https://github.com/yashashwi-s/website">website</a> | JavaScript | 01 Jan 2027 |
 | <a href="https://github.com/yashashwi-s/homebrew-tap">homebrew-tap</a> | Ruby | 30 Dec 2026 |
 | <a href="https://github.com/yashashwi-s/padratnakar">padratnakar</a> | JavaScript | 23 Dec 2026 |
